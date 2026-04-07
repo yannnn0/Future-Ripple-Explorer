@@ -1,0 +1,42 @@
+export type Language = 'en' | 'zh';
+
+export const translations = {
+  en: {
+    appTitle: "Future Ripple Explorer",
+    appSubtitle: "Type a \"what-if\" scenario to visualize its cascading effects across business, society, and the environment.",
+    inputPlaceholder: "What if plastic was banned globally?",
+    analyzing: "Analyzing Ripple Effects...",
+    history: "History",
+    ripplesDiscovered: "ripples discovered",
+    noRipples: "No ripples yet.",
+    startJourney: "Your journey begins with a single \"what if\".",
+    deleteRipple: "Delete ripple",
+    executiveSummary: "Executive Summary",
+    firstOrder: "First Order",
+    rippleEffects: "Ripple Effects",
+    order: "Order",
+    probability: "Probability",
+    generate: "Generate",
+    errorGenerating: "Failed to generate report. Please try again.",
+    language: "Language",
+  },
+  zh: {
+    appTitle: "未来涟漪探索者",
+    appSubtitle: "输入一个“如果……会怎样”的假设场景，可视化其在商业、社会和环境领域的连锁反应。",
+    inputPlaceholder: "如果全球禁止使用塑料会怎样？",
+    analyzing: "正在分析涟漪效应...",
+    history: "历史记录",
+    ripplesDiscovered: "个已探索的涟漪",
+    noRipples: "暂无记录",
+    startJourney: "你的探索之旅始于一个“如果”。",
+    deleteRipple: "删除记录",
+    executiveSummary: "执行摘要",
+    firstOrder: "一级影响",
+    rippleEffects: "涟漪效应",
+    order: "层级",
+    probability: "概率",
+    generate: "生成",
+    errorGenerating: "生成报告失败，请重试。",
+    language: "语言",
+  }
+};
